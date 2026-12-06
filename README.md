@@ -2,7 +2,7 @@
 
 A multiplayer destruction sandbox on Roblox. Players vote on a map, then smash it apart with weapons and abilities to earn cash, which they spend on better weapons, abilities and trails.
 
-▶ **Play it:** [roblox.com/games/87459760065898](https://www.roblox.com/games/87459760065898)
+**Play it:** [roblox.com/games/87459760065898](https://www.roblox.com/games/87459760065898)
 
 I designed and built the whole game solo, from scratch. In December 2026 I audited it and fixed its bugs with the help of AI tools. This repo keeps **both versions**, so you can see what changed:
 
